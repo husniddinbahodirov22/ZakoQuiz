@@ -1,0 +1,6 @@
+{
+  "name": "ZakoQuiz — Interaktiv Viktorina Arenasi",
+  "description": "PDF fayllardan savollarni avtomatik o‘qiydigan, jamoaviy va yakka rejimli zamonaviy o‘zbekcha Kahoot uslubidagi veb-viktorina ilovasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
